@@ -105,7 +105,7 @@ The script checks Docker availability, validates the Compose configuration, and 
 - [ ] Persistent volumes remain after a normal `down`.
 - [ ] Logs have been reviewed for startup or runtime errors.
 
-Only mark checks complete after running them in your own environment. Do not publish credentials, tokens, private data, or unredacted environment files.
+Do not publish credentials, tokens, private data, or unredacted environment files.
 
 ## Key engineering practices demonstrated
 
@@ -122,10 +122,6 @@ Only mark checks complete after running them in your own environment. Do not pub
 
 - [Tinitiate AI Setup – upstream repository](https://github.com/venkata-bcs/tinitiate-ai-setup)
 - [Tinitiate Onboarding Installer](https://github.com/tinitiateprime/tinitiate-onboarding-installer)
-
-## Portfolio evidence to add
-
-Add sanitized screenshots of your own Docker Compose status, successful service health checks, MinIO health response, and troubleshooting results. Do not imply that screenshots or metrics exist until you have captured them.
 
 ## Environment classification
 
